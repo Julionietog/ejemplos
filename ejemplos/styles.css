@@ -1,0 +1,33 @@
+
+body{
+    background-color: aqua;
+    font-family: arial;
+}
+.parrafo1{
+    background-color: black;
+    color: yellow;
+}
+#span1{
+    background-color: black;
+    color: aqua;
+}
+@media (min-width: 100px) and (max-width: 600px) {
+    body {
+        background-color: aqua;
+        color: black;
+    }
+}
+
+@media (min-width: 601px) and (max-width:900px) {
+    body {
+        background-color: black;
+        color: aqua;
+    }
+}
+
+@media (min-width: 901px){
+    body {
+        background-color: aqua;
+        color: black;
+    }
+}
